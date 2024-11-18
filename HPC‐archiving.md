@@ -1,6 +1,6 @@
 ## Storage Overview
 
-https://github.com/user-attachments/assets/4fdb34df-51b7-405f-84e7-017199eae9ed
+![image](https://github.com/user-attachments/assets/60e76985-c566-4977-a2d4-b02b42426480)
 
 The HPC system offers 14 petabytes of IBM Spectrum Scale (GPFS) storage and 700 terabytes of SSD storage.
 All data is backed up and replicated to ensure redundancy and increase effective storage capacity.
@@ -10,7 +10,7 @@ All data is backed up and replicated to ensure redundancy and increase effective
 
 ## Automatic Archiving
 
-https://github.com/user-attachments/assets/171ea5d7-f709-4c08-8daa-822a8f2fbb7d
+![image](https://github.com/user-attachments/assets/a6084792-0990-4bab-8616-5f6745e3b10e)
 
 - Files larger than 4 MB that have not been accessed for 1 year.
 - Archiving Frequency runs **every 2 days**, adding qualifying files to the archive queue.
