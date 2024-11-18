@@ -17,7 +17,7 @@ All data is backed up and replicated to ensure redundancy and increase effective
 
 ## Archiving command line
 
-For more on archiving commands and usage, refer to the [[HPC Archiving tool Guide](https://github.com/ruggleslab/ruggles_lab_home/blob/main/lab_resources/HPC_archiving_tool.md)](https://github.com/ruggleslab/ruggles_lab_home/blob/main/lab_resources/HPC_archiving_tool.md).
+For more on archiving commands and usage, refer to the [[HPC Archiving tool Guide](https://github.com/ruggleslab/ruggles_lab_home/blob/main/lab_resources/HPC_archiving_tool.md)].
 
 ## Recall of Archived Files
 
