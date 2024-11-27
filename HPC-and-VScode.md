@@ -1,17 +1,28 @@
-
-# Connect Vscode to HPC and setup R
-
 ## **Setting Up Visual Studio Code (VSCode) for SSH**
 
-1. Install the **Remote - SSH** extension in VSCode: https://code.visualstudio.com/docs/remote/ssh
+**Authors:** Paul, Matt
+**Date:** 11/27/24
 
-2. **Ask for Job and connect to it**
+## **Description**  
+This guide provides a step-by-step process for connecting VSCode to the HPC. 
 
-   The second part is to ask for a Job on the server to avoid running our script on the logging node. You can manually request a job and connect to it or use an automatic script developed by Matt.
+## **Citations**  
+- [VSCode Remote - SSH Extension Documentation](https://code.visualstudio.com/docs/remote/ssh)  
+- [NYU HPC Documentation](https://sites.google.com/nyu.edu/nyu-hpc/)
+
 
 ---
 
-### **2.1 Automatic Way (by Matt)**
+### **1 Prerequisites**
+
+Install the **Remote - SSH** extension in VSCode: https://code.visualstudio.com/docs/remote/ssh
+
+---
+   
+The second part is to ask for a Job on the server to avoid running our script on the logging node. You can manually request a job and connect to it or use an automatic script developed by Matt.
+
+
+### **2.1 Automatic Way**
 
 The automatic way allows you to request a compute node (with parameters of your choice) and automatically create an SSH config file that will be accessible on VSCode in one click.
 
@@ -155,9 +166,9 @@ The automatic way allows you to request a compute node (with parameters of your 
 
 You can manually request a compute node and configure your SSH settings in `~/.ssh/config`:
 
-**Request a Compute Node first**
+1. **Request a Compute Node first**
 
-### Examples:
+Examples:
 
 #### General Computational Job (Compute Nodes):
 ```bash
@@ -176,7 +187,7 @@ salloc --partition=gpu4_medium --nodes=1 --ntasks=2 --cpus-per-task=4 --gres=gpu
 
 ---
 
-**Change your SSH configuration on your ~./ssh/.config**
+2. **Change your SSH configuration on your ~./ssh/.config**
 
 ```bash
 Host hpc
@@ -185,7 +196,7 @@ User username
 ProxyJump username@bigpurple.nyumc.org
 ```
 
-**Connect to the compute node**
+3. **Connect to the compute node**
 
 Same way as [5. **Connect in VSCode:**](https://github.com/ruggleslab/.github/wiki/HPC-and-VScode#21-automatic-way-by-matt)
 
