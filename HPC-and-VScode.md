@@ -187,7 +187,7 @@ ProxyJump username@bigpurple.nyumc.org
 
 **Connect to the compute node**
 
-Same way as 5. **Connect in VSCode:**:
+Same way as [5. **Connect in VSCode:**](https://github.com/ruggleslab/.github/wiki/HPC-and-VScode#21-automatic-way-by-matt)
 
 
 ---
