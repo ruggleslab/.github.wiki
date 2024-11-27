@@ -13,7 +13,7 @@ This guide provides a step-by-step process for connecting VSCode to the HPC.
 
 ---
 
-### **1 Prerequisites**
+### **1. Prerequisites**
 
 Install the **Remote - SSH** extension in VSCode: https://code.visualstudio.com/docs/remote/ssh
 
