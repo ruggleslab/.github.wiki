@@ -13,16 +13,13 @@ This guide provides a step-by-step process for connecting VSCode to the HPC.
 
 ---
 
-**1. **> ### **Prerequisites**
-
-
+### **1. Prerequisites**
 
 Install the **Remote - SSH** extension in VSCode: https://code.visualstudio.com/docs/remote/ssh
 
 ---
    
 The second part is to ask for a Job on the server to avoid running our script on the logging node. You can manually request a job and connect to it or use an automatic script developed by Matt.
-
 
 ### **2.1 Automatic Way**
 
@@ -31,6 +28,11 @@ The automatic way allows you to request a compute node (with parameters of your 
 1. **Create a Bash File:**
 
    Create a bash file named `bpcn` and copy this code into it. Save it in a folder where it can be accessed.
+
+<details>
+<summary>bpcn</summary>
+<br>
+
 
    ```bash
    bpcn() {
@@ -108,7 +110,7 @@ The automatic way allows you to request a compute node (with parameters of your 
        echo "    StrictHostKeyChecking no" >> ~/.ssh/configx
    }
    ```
-
+</details>
 2. **Add `bpcn` to Your Shell Configuration:**
 
    Add the following lines to your `.zshrc`:
