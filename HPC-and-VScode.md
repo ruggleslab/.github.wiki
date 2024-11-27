@@ -1,14 +1,12 @@
-## **Setting Up Visual Studio Code (VSCode) for SSH**
+## **Setting Up VSCode for SSH**
 
 **Authors:** Paul, Matt
+
 **Date:** 11/27/24
 
 ## **Description**  
 This guide provides a step-by-step process for connecting VSCode to the HPC. 
 
-## **Citations**  
-- [VSCode Remote - SSH Extension Documentation](https://code.visualstudio.com/docs/remote/ssh)  
-- [NYU HPC Documentation](https://sites.google.com/nyu.edu/nyu-hpc/)
 
 
 ---
