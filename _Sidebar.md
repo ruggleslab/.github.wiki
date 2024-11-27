@@ -1,3 +1,5 @@
-Quick Links
+### **Ruggles Lab Wiki**
 
-	•	[Home](./HOME)
+#### **Quick Links**
+- [Home](https://github.com/ruggleslab/.github/wiki)
+
