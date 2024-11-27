@@ -172,20 +172,20 @@ You can manually request a compute node and configure your SSH settings in `~/.s
 
 Examples:
 
-#### General Computational Job (Compute Nodes):
 ```bash
 salloc --partition=cpu_short --nodes=1 --ntasks=4 --cpus-per-task=2 --time=2:00:00 --mem-per-cpu=8G
 ```
+> General Computational Job (Compute Nodes)
 
-#### High-Memory Job (Fat Nodes):
 ```bash
 salloc --partition=fn_medium --nodes=1 --ntasks=1 --cpus-per-task=10 --time=12:00:00 --mem=512G
 ```
+> High-Memory Job (Fat Nodes)
 
-#### GPU-Accelerated Job:
 ```bash
 salloc --partition=gpu4_medium --nodes=1 --ntasks=2 --cpus-per-task=4 --gres=gpu:2 --time=5-00:00:00 --mem-per-cpu=16G
 ```
+> GPU-Accelerated Job
 
 ---
 
